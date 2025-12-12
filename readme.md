@@ -1,0 +1,1 @@
+În acest laborator am exersat elementele de bază ale limbajului C, folosind operatori aritmetici și logici, funcții matematice și diferite tipuri de date. Am lucrat cu instrucțiuni de intrare/ieșire și am implementat condiții pentru a înțelege modul de funcționare al limbajului.
