@@ -1,1 +1,3 @@
 În acest laborator am exersat elementele de bază ale limbajului C, folosind operatori aritmetici și logici, funcții matematice și diferite tipuri de date. Am lucrat cu instrucțiuni de intrare/ieșire și am implementat condiții pentru a înțelege modul de funcționare al limbajului.
+
+În urma acestui laborator am consolidat cunoștințele de bază despre limbajul C, lucrând cu operatori aritmetici și logici, funcții matematice și tipuri de date primitive. Exercițiile realizate m-au ajutat să înțeleg modul în care limbajul procesează expresiile, condițiile și instrucțiunile de intrare/ieșire, oferindu-mi o bază solidă pentru dezvoltarea ulterioară în programare.
